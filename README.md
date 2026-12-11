@@ -62,11 +62,17 @@
 
 ---
 
-## 📈 Contribution Activity
+## 🐍 My Contribution Journey
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=codewithvicky80-cpu&theme=tokyo-night&hide_border=true)](https://github.com/codewithvicky80-cpu)
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/codewithvicky80-cpu/codewithvicky80-cpu/output/github-snake.svg" width="100%" alt="Contribution Snake"/>
+
+</div>
 
 ---
+
+
 
 ## 🎯 What You Will Find Here
 
