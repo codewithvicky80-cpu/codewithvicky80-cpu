@@ -7,7 +7,7 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=codewithvicky80-cpu&label=Profile%20Views&color=blueviolet&style=for-the-badge)
 
-![Projects](https://img.shields.io/badge/Coding%20Projects-02-blue?style=for-the-badge)
+![Projects](https://img.shields.io/badge/Coding%20Projects-12-blue?style=for-the-badge)
 ![Source Code](https://img.shields.io/badge/Source%20Code-FREE-success?style=for-the-badge)
 
 </div>
@@ -35,6 +35,16 @@ All coding projects are organized in serial order. Explore, learn, download and 
 |:---:|---|---|:---:|:---:|
 | 01 | 🛒 Meesho Clone | HTML, CSS, JS | [![Code](https://img.shields.io/badge/Source-Code-blue?style=flat-square&logo=github)](https://github.com/codewithvicky80-cpu/meesho-clone-html-css-js) | — |
 | 02 | 🧱 3D Block Portfolio | Three.js, HTML, CSS, JS | [![Code](https://img.shields.io/badge/Source-Code-blue?style=flat-square&logo=github)](https://github.com/codewithvicky80-cpu/3d-developer-portfolio) | [![Demo](https://img.shields.io/badge/Live-Demo-success?style=flat-square)](https://codewithvicky80-cpu.github.io/3d-developer-portfolio/) |
+| 03 | 💳 UPI QR Maker | HTML, CSS, JS | [![Code](https://img.shields.io/badge/Source-Code-blue?style=flat-square&logo=github)](https://github.com/codewithvicky80-cpu/3d-developer-portfolio/tree/main/projects/upi-qr-maker) | [![Demo](https://img.shields.io/badge/Live-Demo-success?style=flat-square)](https://codewithvicky80-cpu.github.io/3d-developer-portfolio/projects/upi-qr-maker/) |
+| 04 | 🧾 GST Invoice Maker | HTML, CSS, JS | [![Code](https://img.shields.io/badge/Source-Code-blue?style=flat-square&logo=github)](https://github.com/codewithvicky80-cpu/3d-developer-portfolio/tree/main/projects/gst-invoice) | [![Demo](https://img.shields.io/badge/Live-Demo-success?style=flat-square)](https://codewithvicky80-cpu.github.io/3d-developer-portfolio/projects/gst-invoice/) |
+| 05 | 🏦 EMI Calculator | HTML, CSS, JS | [![Code](https://img.shields.io/badge/Source-Code-blue?style=flat-square&logo=github)](https://github.com/codewithvicky80-cpu/3d-developer-portfolio/tree/main/projects/emi-calculator) | [![Demo](https://img.shields.io/badge/Live-Demo-success?style=flat-square)](https://codewithvicky80-cpu.github.io/3d-developer-portfolio/projects/emi-calculator/) |
+| 06 | 💰 Kharcha | HTML, CSS, JS | [![Code](https://img.shields.io/badge/Source-Code-blue?style=flat-square&logo=github)](https://github.com/codewithvicky80-cpu/3d-developer-portfolio/tree/main/projects/kharcha) | [![Demo](https://img.shields.io/badge/Live-Demo-success?style=flat-square)](https://codewithvicky80-cpu.github.io/3d-developer-portfolio/projects/kharcha/) |
+| 07 | ⌨️ Typing Speed Test | HTML, CSS, JS | [![Code](https://img.shields.io/badge/Source-Code-blue?style=flat-square&logo=github)](https://github.com/codewithvicky80-cpu/3d-developer-portfolio/tree/main/projects/typing-test) | [![Demo](https://img.shields.io/badge/Live-Demo-success?style=flat-square)](https://codewithvicky80-cpu.github.io/3d-developer-portfolio/projects/typing-test/) |
+| 08 | 📊 Sorting Visualizer | HTML, CSS, JS | [![Code](https://img.shields.io/badge/Source-Code-blue?style=flat-square&logo=github)](https://github.com/codewithvicky80-cpu/3d-developer-portfolio/tree/main/projects/sorting-visualizer) | [![Demo](https://img.shields.io/badge/Live-Demo-success?style=flat-square)](https://codewithvicky80-cpu.github.io/3d-developer-portfolio/projects/sorting-visualizer/) |
+| 09 | 🧭 Path Finder | HTML, CSS, JS | [![Code](https://img.shields.io/badge/Source-Code-blue?style=flat-square&logo=github)](https://github.com/codewithvicky80-cpu/3d-developer-portfolio/tree/main/projects/path-finder) | [![Demo](https://img.shields.io/badge/Live-Demo-success?style=flat-square)](https://codewithvicky80-cpu.github.io/3d-developer-portfolio/projects/path-finder/) |
+| 10 | 📌 Task Board | HTML, CSS, JS | [![Code](https://img.shields.io/badge/Source-Code-blue?style=flat-square&logo=github)](https://github.com/codewithvicky80-cpu/3d-developer-portfolio/tree/main/projects/task-board) | [![Demo](https://img.shields.io/badge/Live-Demo-success?style=flat-square)](https://codewithvicky80-cpu.github.io/3d-developer-portfolio/projects/task-board/) |
+| 11 | 🔎 JSON Viewer | HTML, CSS, JS | [![Code](https://img.shields.io/badge/Source-Code-blue?style=flat-square&logo=github)](https://github.com/codewithvicky80-cpu/3d-developer-portfolio/tree/main/projects/json-viewer) | [![Demo](https://img.shields.io/badge/Live-Demo-success?style=flat-square)](https://codewithvicky80-cpu.github.io/3d-developer-portfolio/projects/json-viewer/) |
+| 12 | 🎮 Block Tower | Three.js, JS | [![Code](https://img.shields.io/badge/Source-Code-blue?style=flat-square&logo=github)](https://github.com/codewithvicky80-cpu/3d-developer-portfolio/tree/main/projects/block-tower) | [![Demo](https://img.shields.io/badge/Live-Demo-success?style=flat-square)](https://codewithvicky80-cpu.github.io/3d-developer-portfolio/projects/block-tower/) |
 
 > ⭐ New coding projects will be added regularly. Follow this profile to stay updated!
 
