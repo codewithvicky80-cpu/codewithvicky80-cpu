@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:7F00FF&height=220&section=header&text=Code%20With%20Vicky&fontSize=45&fontColor=ffffff&animation=fadeIn" width="100%"/>
+<a href="https://codewithvicky80-cpu.github.io/3d-developer-portfolio/"><img src="banner.svg" width="100%" alt="Code With Vicky, written in 3D blocks"/></a>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Coding+Content+Creator;Free+Source+Code;Learn+Code+Build+Repeat)](https://git.io/typing-svg)
 
@@ -34,7 +34,7 @@ All coding projects are organized in serial order. Explore, learn, download and 
 | No. | Project Name | Technologies | Source Code | Live Demo |
 |:---:|---|---|:---:|:---:|
 | 01 | 🛒 Meesho Clone | HTML, CSS, JS | [![Code](https://img.shields.io/badge/Source-Code-blue?style=flat-square&logo=github)](https://github.com/codewithvicky80-cpu/meesho-clone-html-css-js) | — |
-| 02 | 🌐 Futuristic 3D Portfolio | HTML, CSS, JS | [![Code](https://img.shields.io/badge/Source-Code-blue?style=flat-square&logo=github)](https://github.com/codewithvicky80-cpu/3d-developer-portfolio) | [![Demo](https://img.shields.io/badge/Live-Demo-success?style=flat-square)](https://codewithvicky80-cpu.github.io/3d-developer-portfolio/) |
+| 02 | 🧱 3D Block Portfolio | Three.js, HTML, CSS, JS | [![Code](https://img.shields.io/badge/Source-Code-blue?style=flat-square&logo=github)](https://github.com/codewithvicky80-cpu/3d-developer-portfolio) | [![Demo](https://img.shields.io/badge/Live-Demo-success?style=flat-square)](https://codewithvicky80-cpu.github.io/3d-developer-portfolio/) |
 
 > ⭐ New coding projects will be added regularly. Follow this profile to stay updated!
 
@@ -83,20 +83,6 @@ Happy Coding! 🚀
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=codewithvicky80-cpu&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codewithvicky80-cpu&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<img src="https://streak-stats.demolab.com?user=codewithvicky80-cpu&theme=tokyonight&hide_border=true" width="70%"/>
-
-</div>
-
----
-
 ## 🐍 My Contribution Journey
 
 <div align="center">
@@ -113,6 +99,10 @@ Happy Coding! 🚀
 
 <a href="https://vicky-chaubey.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<a href="https://www.youtube.com/@codewithvicky-w5p">
+<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
 </a>
 
 <a href="mailto:codewithvicky80@gmail.com">
