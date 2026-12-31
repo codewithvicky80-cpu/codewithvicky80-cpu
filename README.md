@@ -14,6 +14,12 @@
 Full stack developer from India. I build web and mobile products and turn them into tutorials, with free source code.
 **Click any box below to open the project.**
 
+## 🚀 Full stack projects
+
+<p align="center">
+<a href="https://github.com/codewithvicky80-cpu/payflow"><img src="cards/payflow.png" width="260" alt="PayFlow, a test-money wallet: get the code"></a>
+</p>
+
 ## 🧰 Tools you can use today
 
 <p align="center">
@@ -43,6 +49,7 @@ Full stack developer from India. I build web and mobile products and turn them i
 
 | Project | Code | Live |
 |---|---|---|
+| PayFlow | [Open code](https://github.com/codewithvicky80-cpu/payflow) | Code only |
 | UPI QR Maker | [Open code](https://github.com/codewithvicky80-cpu/3d-developer-portfolio/tree/main/projects/upi-qr-maker) | [Open demo](https://codewithvicky80-cpu.github.io/3d-developer-portfolio/projects/upi-qr-maker/) |
 | GST Invoice Maker | [Open code](https://github.com/codewithvicky80-cpu/3d-developer-portfolio/tree/main/projects/gst-invoice) | [Open demo](https://codewithvicky80-cpu.github.io/3d-developer-portfolio/projects/gst-invoice/) |
 | EMI Calculator | [Open code](https://github.com/codewithvicky80-cpu/3d-developer-portfolio/tree/main/projects/emi-calculator) | [Open demo](https://codewithvicky80-cpu.github.io/3d-developer-portfolio/projects/emi-calculator/) |
@@ -56,7 +63,9 @@ Full stack developer from India. I build web and mobile products and turn them i
 | 3D Block Portfolio | [Open code](https://github.com/codewithvicky80-cpu/3d-developer-portfolio) | [Open demo](https://codewithvicky80-cpu.github.io/3d-developer-portfolio/) |
 | Meesho Clone | [Open code](https://github.com/codewithvicky80-cpu/meesho-clone-html-css-js) | Code only |
 
-**To download:** open the [repository](https://github.com/codewithvicky80-cpu/3d-developer-portfolio), press the green **Code** button, choose **Download ZIP**, extract it and open `index.html`.
+**To run PayFlow:** follow the steps in [its README](https://github.com/codewithvicky80-cpu/payflow#run-it).
+
+**To download the other projects:** open the [repository](https://github.com/codewithvicky80-cpu/3d-developer-portfolio), press the green **Code** button, choose **Download ZIP**, extract it and open `index.html`.
 
 </details>
 
@@ -69,7 +78,7 @@ Full stack developer from India. I build web and mobile products and turn them i
 
 ## 🛠️ What I work with
 
-<p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mysql,python,django,git,github,vscode,linux,nginx,vercel&perline=8" alt="HTML, CSS, JavaScript, React, Node.js, Express, MySQL, Python, Django, Git, GitHub, VS Code, Linux, Nginx, Vercel"></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,mysql,docker,python,django,git,github,vscode,linux,nginx,vercel&perline=9" alt="HTML, CSS, JavaScript, TypeScript, React, Node.js, Express, MySQL, Docker, Python, Django, Git, GitHub, VS Code, Linux, Nginx, Vercel"></p>
 
 ## 🐍 My contributions
 
