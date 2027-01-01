@@ -43,7 +43,7 @@ Full stack developer from India. I build web and mobile products and turn them i
 <a href="https://github.com/codewithvicky80-cpu/meesho-clone-html-css-js"><img src="cards/meesho-clone.png" width="260" alt="Meesho Clone: get the code"></a>
 </p>
 
-<p align="center"><a href="https://codewithvicky-store.netlify.app/live/projects/"><img src="https://img.shields.io/badge/See%20all%20projects-ff4a34?style=for-the-badge" alt="See all projects"></a></p>
+<p align="center"><a href="https://codewithvicky-store.netlify.app/demos"><img src="https://img.shields.io/badge/See%20all%20projects-ff4a34?style=for-the-badge" alt="See all projects"></a></p>
 
 **Want the source code of a project?** Get it from the [Code Store](https://codewithvicky-store.netlify.app/projects).
 
