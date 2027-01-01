@@ -3,6 +3,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Coding+Content+Creator;Free+Source+Code;Learn+Code+Build+Repeat" alt="Full Stack Developer, Coding Content Creator, Free Source Code"></p>
 
 <p align="center">
+<a href="https://codewithvicky-store.netlify.app"><img src="https://img.shields.io/badge/Code%20Store-FFC629?style=for-the-badge&logo=netlify&logoColor=1b1440" alt="Code store"></a>
 <a href="https://codewithvicky80-cpu.github.io/3d-developer-portfolio/"><img src="https://img.shields.io/badge/3D%20Portfolio-1b1440?style=for-the-badge&logo=threedotjs&logoColor=white" alt="3D portfolio"></a>
 <a href="https://www.youtube.com/@codewithvicky-w5p"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 <a href="https://www.linkedin.com/in/vickychaubey73/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
@@ -17,7 +18,7 @@ Full stack developer from India. I build web and mobile products and turn them i
 ## 🚀 Full stack projects
 
 <p align="center">
-<a href="https://github.com/codewithvicky80-cpu/payflow"><img src="cards/payflow.png" width="260" alt="PayFlow, a test-money wallet: get the code"></a>
+<a href="https://codewithvicky-store.netlify.app/p/payflow"><img src="cards/payflow.png" width="260" alt="PayFlow, a test-money wallet: get the code"></a>
 </p>
 
 ## 🧰 Tools you can use today
