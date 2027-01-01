@@ -30,6 +30,13 @@ Full stack developer from India. I build web and mobile products and turn them i
 <a href="https://codewithvicky-store.netlify.app/live/projects/kharcha/"><img src="cards/kharcha.png" width="260" alt="Kharcha: open live demo"></a>
 <a href="https://codewithvicky-store.netlify.app/live/projects/task-board/"><img src="cards/task-board.png" width="260" alt="Task Board: open live demo"></a>
 <a href="https://codewithvicky-store.netlify.app/live/projects/json-viewer/"><img src="cards/json-viewer.png" width="260" alt="JSON Viewer: open live demo"></a>
+<a href="https://codewithvicky-store.netlify.app/live/projects/attendance/"><img src="cards/attendance.png" width="260" alt="Attendance 75%: open live demo"></a>
+<a href="https://codewithvicky-store.netlify.app/live/projects/resume-maker/"><img src="cards/resume-maker.png" width="260" alt="Resume Maker: open live demo"></a>
+<a href="https://codewithvicky-store.netlify.app/live/projects/photo-resizer/"><img src="cards/photo-resizer.png" width="260" alt="Photo Resizer: open live demo"></a>
+<a href="https://codewithvicky-store.netlify.app/live/projects/bill-split/"><img src="cards/bill-split.png" width="260" alt="Bill Split: open live demo"></a>
+<a href="https://codewithvicky-store.netlify.app/live/projects/habit-tracker/"><img src="cards/habit-tracker.png" width="260" alt="Habit Tracker: open live demo"></a>
+<a href="https://codewithvicky-store.netlify.app/live/projects/markdown-notes/"><img src="cards/markdown-notes.png" width="260" alt="Markdown Notes: open live demo"></a>
+<a href="https://codewithvicky-store.netlify.app/live/projects/drawing-board/"><img src="cards/drawing-board.png" width="260" alt="Drawing Board: open live demo"></a>
 </p>
 
 ## 🎮 Learn and play
@@ -39,6 +46,9 @@ Full stack developer from India. I build web and mobile products and turn them i
 <a href="https://codewithvicky-store.netlify.app/live/projects/path-finder/"><img src="cards/path-finder.png" width="260" alt="Path Finder: open live demo"></a>
 <a href="https://codewithvicky-store.netlify.app/live/projects/typing-test/"><img src="cards/typing-test.png" width="260" alt="Typing Speed Test: open live demo"></a>
 <a href="https://codewithvicky-store.netlify.app/live/projects/block-tower/"><img src="cards/block-tower.png" width="260" alt="Block Tower: open live demo"></a>
+<a href="https://codewithvicky-store.netlify.app/live/projects/chess/"><img src="cards/chess.png" width="260" alt="Chess: open live demo"></a>
+<a href="https://codewithvicky-store.netlify.app/live/projects/sudoku/"><img src="cards/sudoku.png" width="260" alt="Sudoku: open live demo"></a>
+<a href="https://codewithvicky-store.netlify.app/live/projects/snake/"><img src="cards/snake.png" width="260" alt="Snake: open live demo"></a>
 <a href="https://codewithvicky-store.netlify.app/live/"><img src="cards/portfolio.png" width="260" alt="3D Block Portfolio: open live demo"></a>
 <a href="https://github.com/codewithvicky80-cpu/meesho-clone-html-css-js"><img src="cards/meesho-clone.png" width="260" alt="Meesho Clone: get the code"></a>
 </p>
