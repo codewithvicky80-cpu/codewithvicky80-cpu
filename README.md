@@ -21,6 +21,21 @@ Full stack developer from India. I build web and mobile products and turn them i
 <a href="https://codewithvicky-store.netlify.app/p/payflow"><img src="cards/payflow.png" width="260" alt="PayFlow, a test-money wallet: get the code"></a>
 </p>
 
+## 🏪 Websites and tools for business
+
+<p align="center">
+<a href="https://codewithvicky-store.netlify.app/live/projects/restaurant-menu/"><img src="cards/restaurant-menu.png" width="260" alt="Restaurant Menu: open live demo"></a>
+<a href="https://codewithvicky-store.netlify.app/live/projects/salon-booking/"><img src="cards/salon-booking.png" width="260" alt="Salon Booking: open live demo"></a>
+<a href="https://codewithvicky-store.netlify.app/live/projects/gym-website/"><img src="cards/gym-website.png" width="260" alt="Gym Website: open live demo"></a>
+<a href="https://codewithvicky-store.netlify.app/live/projects/property-finder/"><img src="cards/property-finder.png" width="260" alt="Property Finder: open live demo"></a>
+<a href="https://codewithvicky-store.netlify.app/live/projects/wedding-invite/"><img src="cards/wedding-invite.png" width="260" alt="Wedding Invitation: open live demo"></a>
+<a href="https://codewithvicky-store.netlify.app/live/projects/shop-billing/"><img src="cards/shop-billing.png" width="260" alt="Shop Billing: open live demo"></a>
+<a href="https://codewithvicky-store.netlify.app/live/projects/token-queue/"><img src="cards/token-queue.png" width="260" alt="Token Queue: open live demo"></a>
+<a href="https://codewithvicky-store.netlify.app/live/projects/stock-register/"><img src="cards/stock-register.png" width="260" alt="Stock Register: open live demo"></a>
+<a href="https://codewithvicky-store.netlify.app/live/projects/sales-dashboard/"><img src="cards/sales-dashboard.png" width="260" alt="Sales Dashboard: open live demo"></a>
+<a href="https://codewithvicky-store.netlify.app/live/projects/mock-test/"><img src="cards/mock-test.png" width="260" alt="Mock Test: open live demo"></a>
+</p>
+
 ## 🧰 Tools you can use today
 
 <p align="center">
